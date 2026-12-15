@@ -64,6 +64,12 @@
       if (typeof lightbox.showModal === 'function') lightbox.showModal();
     });
   });
+  var contactCredit = document.getElementById('contact-credit');
+  if (contactCredit) {
+    contactCredit.addEventListener('click', function () {
+      if (typeof credits.showModal === 'function') credits.showModal();
+    });
+  }
   var creditBtn = document.getElementById('credit-info');
   if (creditBtn) {
     creditBtn.addEventListener('click', function () {
