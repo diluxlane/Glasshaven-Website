@@ -1,0 +1,6 @@
+node_modules
+.DS_Store
+*.log
+index-shot.html
+index-debug.html
+index-diag.html
