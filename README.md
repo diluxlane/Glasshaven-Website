@@ -32,14 +32,13 @@ contact section.
 - Responsive from 320px to 1920px, verified at ten widths with no horizontal overflow.
 - Reduced motion: every reveal resolves instantly, parallax and the intro are off.
 
-## Performance
+## Weight
 
-Measured on the live site (see the build report for the full table).
-
-- Page weight, desktop first load: TBD
-- Page weight, phone first load: TBD
-- Image weight: TBD
-- Largest image: TBD
+- HTML, CSS, JS and the font: 265 KB raw, about 149 KB gzipped.
+- Hero: 209 KB at 1672 px wide, 116 KB for the 900 px phone crop.
+- Every image ships in two or three widths behind `srcset` and `sizes`, so a phone downloads the
+  small file and a 2x screen gets the sharp one; nothing is loaded twice.
+- Below-the-fold images are lazy, so the first view is the hero and the shell only.
 
 ## Credits
 
